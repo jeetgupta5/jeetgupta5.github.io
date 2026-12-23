@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<section class="intro"><p class="eyebrow">JEET GUPTA / BLOG</p><h1>Engineering is a process.<br><em>Here's what I'm learning.</em></h1><p>Notes on AI, data science, and software engineering, from building real projects to understanding the decisions behind them.</p></section>
+<section class="articles" aria-labelledby="latest"><div class="section-head"><h2 id="latest">Articles</h2><span>{{ site.posts.size }} published</span></div>
+{% for post in site.posts %}
+<article class="post-card"><div class="post-meta"><span>{{ post.category | escape }}</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b %Y" }}</time></div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | escape }}</p><div class="post-bottom"><span>{{ post.reading_time | escape }}</span><a class="read" href="{{ post.url | relative_url }}">Read article →</a></div></article>
+{% endfor %}
+</section>

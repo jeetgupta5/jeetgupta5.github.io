@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<article class="article">
+<a class="back" href="{{ '/' | relative_url }}">← All articles</a>
+<header class="article-head"><div class="eyebrow">{{ page.category | escape }} <span>·</span> {{ page.date | date: "%d %B %Y" }}</div><h1>{{ page.title | escape }}</h1><p class="lede">{{ page.description | escape }}</p><div class="byline">{{ site.title | escape }} · {{ page.reading_time | escape }}</div></header>
+<div class="prose">{{ content }}</div>
+</article>

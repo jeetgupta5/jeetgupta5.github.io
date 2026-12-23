@@ -1,0 +1,9 @@
+title: Jeet Gupta
+description: Engineering notes on AI, data, and software.
+url: "https://jeetgupta5.github.io"
+baseurl: ""
+timezone: Asia/Kolkata
+markdown: kramdown
+permalink: /articles/:title/
+exclude:
+  - README.md

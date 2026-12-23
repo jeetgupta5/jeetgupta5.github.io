@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="{{ '/' | relative_url }}">Jeet<span> Gupta</span><small>Engineering notes</small></a><div class="nav-links"><a href="{{ '/' | relative_url }}">Articles</a><a href="https://github.com/jeetgupta5">GitHub ↗</a></div></nav></header>
+<main class="wrap" id="main">{{ content }}</main>
+<footer class="wrap footer"><span>© {{ site.time | date: '%Y' }} Jeet Gupta</span><a href="https://github.com/jeetgupta5">Find me on GitHub ↗</a></footer>
+</body>
+</html>
